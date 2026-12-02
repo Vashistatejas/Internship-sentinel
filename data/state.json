@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T22:19:16.854535+00:00",
+  "updated_at": "2026-12-02T17:43:56.398679+00:00",
   "seen": {
     "publicis sapient:2026-145047": {
       "title": "Systems Analyst",
@@ -54,6 +54,12 @@
       "url": "https://www.coinbase.com/careers/positions/8411576?gh_jid=8411576",
       "company": "Coinbase",
       "first_seen": "2026-11-24T22:27:33.309922+00:00"
+    },
+    "meesho:4699e2bb-8067-46dd-8be7-e8f94e5b476c": {
+      "title": "Trainee - Recruitment Coordinator",
+      "url": "https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c",
+      "company": "Meesho",
+      "first_seen": "2026-12-02T17:43:56.225601+00:00"
     }
   }
 }
